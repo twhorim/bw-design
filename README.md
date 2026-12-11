@@ -2,7 +2,6 @@
 
 백워드 수업·평가 통합설계 연수에서 교사가 생성형 AI(Gemini, ChatGPT 등)나 Gemini Notebook과 함께 설계안을 쓰도록 돕는 단일 HTML 웹앱입니다. 예시를 복사하는 도구가 아니라, **내 프롬프트를 먼저 쓰고 예시와 비교하며** 프롬프트 작성 능력을 기르는 도구입니다.
 
-- 바로 쓰기: https://claude.ai/artifact/MjHCtEBSYTGMfAfUNG12Jj
 - 함께 쓰는 자료: [활동지] AI·디지털 도구 활용 교수학습 설계안(구글 슬라이드), 수업 설계 한 장 포스터 만들기 앱
 - 상세 기획: [PRD.md](PRD.md)
 
